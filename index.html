@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Find and share secondhand student essentials on ReOwn, the campus marketplace.">
+  <title>ReOwn | Student Marketplace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="ReOwn home"><span class="brand-icon" aria-hidden="true">↻</span><span>Re<span class="brand-accent">Own</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Marketplace</a><a href="requests.html">Requests</a><a href="messages.html">Messages</a><a href="support.html">Help</a></nav>
+    <div class="header-actions"><a class="account-link" href="login.html">Sign in</a><a class="button primary header-sell" href="sell.html">＋ Sell an item</a></div>
+  </div></header>
+  <main id="main" class="shell marketplace">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content"><div class="hero-kicker">STUDENT MARKETPLACE</div><h1 id="hero-title">Buy &amp; sell.<br><em>Stay on campus.</em></h1><p>Find textbooks, tech, and everyday essentials from other students. Pass on what you no longer need.</p>
+        <form class="hero-search" action="index.html" method="get" role="search"><label class="sr-only" for="search">Search listings</label><input id="search" type="search" name="q" placeholder="Search books, notes, tech…"><button type="submit">Search</button></form>
+      </div><div class="hero-photo"><img src="assets/campus-hero.png" alt="Canvas backpack, used textbooks, headphones, and calculator" width="1536" height="1024"></div>
+    </section>
+    <nav class="categories" aria-label="Listing categories"><a class="category" href="#listings">All items</a><a class="category" href="#books">Books</a><a class="category" href="#notes">Notes</a><a class="category" href="#electronics">Electronics</a><a class="category" href="#calculators">Calculators</a><a class="category" href="#lab">Lab supplies</a><a class="category" href="#hostel">Hostel</a></nav>
+    <section class="browse-layout" id="listings"><aside class="filter-panel" aria-label="Listing filters"><div class="filter-heading"><h2>Filters</h2></div><fieldset><legend>Condition</legend><label class="checkbox"><input type="checkbox"> Brand new</label><label class="checkbox"><input type="checkbox"> Like new</label><label class="checkbox"><input type="checkbox"> Excellent</label><label class="checkbox"><input type="checkbox"> Good</label><label class="checkbox"><input type="checkbox"> Used</label></fieldset><label class="filter-field">Department<select><option>All departments</option><option>Computer Engineering</option><option>Mechanical Engineering</option><option>Information Technology</option></select></label><label class="filter-field">Year<select><option>All years</option><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Final Year</option></select></label><label class="filter-field">Maximum price<input type="range" min="0" max="50000" value="50000"><output>₹50,000</output></label></aside>
+      <div class="listing-section"><div class="listing-heading"><div><h2>Browse listings</h2><p>Student essentials, ready for a new home</p></div><label class="sort-control"><span>Sort by</span><select><option>Newest first</option><option>Price: low to high</option><option>Price: high to low</option></select></label></div>
+        <div class="listing-grid">
+          <article class="listing-card" id="books"><a class="card-photo-link" href="listing-books.html"><div class="listing-photo"><div class="photo-tile books"></div></div></a><div class="card-content"><div class="card-meta"><span>Books</span><span class="condition">Good</span></div><h3><a href="listing-books.html">Engineering maths textbook set</a></h3><div class="card-bottom"><strong>₹650</strong><span>Campus pickup</span></div></div></article>
+          <article class="listing-card" id="calculators"><a class="card-photo-link" href="listing-calculator.html"><div class="listing-photo"><div class="photo-tile calculator"></div></div></a><div class="card-content"><div class="card-meta"><span>Calculators</span><span class="condition">Like new</span></div><h3><a href="listing-calculator.html">Scientific calculator</a></h3><div class="card-bottom"><strong>₹850</strong><span>Campus pickup</span></div></div></article>
+          <article class="listing-card" id="electronics"><a class="card-photo-link" href="listing-headphones.html"><div class="listing-photo"><div class="photo-tile headphones"></div></div></a><div class="card-content"><div class="card-meta"><span>Electronics</span><span class="condition">Excellent</span></div><h3><a href="listing-headphones.html">Wireless over-ear headphones</a></h3><div class="card-bottom"><strong>₹1,800</strong><span>Campus pickup</span></div></div></article>
+          <article class="listing-card"><a class="card-photo-link" href="listing-backpack.html"><div class="listing-photo"><div class="photo-tile backpack"></div></div></a><div class="card-content"><div class="card-meta"><span>Other</span><span class="condition">Good</span></div><h3><a href="listing-backpack.html">Olive canvas backpack</a></h3><div class="card-bottom"><strong>₹550</strong><span>Campus pickup</span></div></div></article>
+          <article class="listing-card" id="notes"><a class="card-photo-link" href="listing-notes.html"><div class="listing-photo"><div class="photo-tile notes"></div></div></a><div class="card-content"><div class="card-meta"><span>Notes</span><span class="condition">Excellent</span></div><h3><a href="listing-notes.html">First-year class notes bundle</a></h3><div class="card-bottom"><strong>₹300</strong><span>Campus pickup</span></div></div></article>
+          <article class="listing-card" id="hostel"><a class="card-photo-link" href="listing-lamp.html"><div class="listing-photo"><div class="photo-tile lamp"></div></div></a><div class="card-content"><div class="card-meta"><span>Hostel</span><span class="condition">Like new</span></div><h3><a href="listing-lamp.html">Compact study lamp</a></h3><div class="card-bottom"><strong>₹720</strong><span>Campus pickup</span></div></div></article>
+        </div>
+      </div>
+    </section>
+    <aside class="safety-band"><span class="safety-icon" aria-hidden="true">✓</span><div><h2>Trading on campus?</h2><p>Arrange a public meetup and check the item before you buy.</p></div><a href="support.html" class="button secondary">Safety tips</a></aside>
+  </main>
+  <footer class="site-footer"><div class="shell footer-grid"><div class="footer-brand"><a class="brand" href="index.html">Re<span class="brand-accent">Own</span></a><p>Buy and sell student essentials on campus.</p></div><div><h2>Marketplace</h2><a href="index.html">Browse listings</a><a href="sell.html">Sell an item</a><a href="requests.html">Request board</a></div><div><h2>Your account</h2><a href="wishlist.html">Wishlist</a><a href="messages.html">Messages</a><a href="bills.html">My bills</a></div><div><h2>ReOwn</h2><a href="about.html">About</a><a href="support.html">Help center</a></div><p class="footer-copy">© 2026 ReOwn</p></div></footer>
+</body></html>
